@@ -1,7 +1,7 @@
 # ignore all .txt files
-*.txt
+
 Week 3 Meeting-20260607_203722-Meeting Recording.mp4
 Week3_Lecture Notes - Loops 1.pdf
 Weekly Assignment Review Meeting-20260606_204619-Meeting Recording.mp4
 wk3_practice.ipynb
-.gitignore
+*ore
